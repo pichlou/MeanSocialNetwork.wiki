@@ -56,6 +56,8 @@ Local server's URL is localhost:3000 and local client's URL is localhost:4200.Cl
 ### NOTE! 
 **For insert data in database use bcrypt hashed password in password(i.e. b0$GAr7E38xZ0.pIq8SgwoYpuqWKepsGA1HgejbZXmm0dOlHbPzOSB9q for 123456789 password)**
 
+# poking module description
+search people and click it poke user,and user can see poked number after login,now toast(not implemented notification after poke and see who poked user,count of poked must be reset after user open and see that)
 
 # Total time spent
 Total 22 hours time spend for the project : 
