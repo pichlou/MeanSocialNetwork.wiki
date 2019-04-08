@@ -59,6 +59,10 @@ Local server's URL is localhost:3000 and local client's URL is localhost:4200.Cl
 # poking module description
 search people and click it poke user,and user can see poked number after login,now toast(not implemented notification after poke and see who poked user,count of poked must be reset after user open and see that)
 
+# video address
+* Desktop  https://www.youtube.com/watch?v=oR-yIDNHUkA&feature=youtu.be
+* Mobile  https://www.youtube.com/watch?v=m7RsN2wLfyc&feature=youtu.be
+
 # Total time spent
 Total 22 hours time spend for the project : 
   * Learning 8h
