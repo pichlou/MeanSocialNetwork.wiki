@@ -18,9 +18,9 @@ Local server's URL is localhost:3000 and local client's URL is localhost:4200.Cl
 * open http://localhost:4200/
 
 # Project structure
-`$/
-  app/                      ---->server directory
-    config/                 ---->database config files
+```$/
+  app/                      ---->server directory 
+    config/                 ---->database config files 
     controller/             ---->api controller file
     model/                  ---->database model file
     router/                 ---->api route file 
@@ -41,16 +41,17 @@ Local server's URL is localhost:3000 and local client's URL is localhost:4200.Cl
         search.service.ts   ---->search service file(for live search people)
   index.js                  ---->main app server index file
   package.json              ---->dependencies json file
-`
+```
  
 # Api list
 
-`   app.post('/api/auth', controller.signin);  ---->authentication api
+``` 
+    app.post('/api/auth', controller.signin);                                  ---->authentication api
     app.post('/api/profile/update', [verifyToken], controller.updateProfile);  ---->update profile data api
-    app.post('/api/user/poke',  controller.createPoke);  ---->poking user if searched api
-    app.get('/api/user', [verifyToken], controller.userContent);  ---->get user info api
-    app.get('/api/user/list', controller.userList);  ---->get users list for search people api
-`
+    app.post('/api/user/poke',  controller.createPoke);                        ---->poking user if searched api
+    app.get('/api/user', [verifyToken], controller.userContent);               ---->get user info api
+    app.get('/api/user/list', controller.userList);                            ---->get users list for search people api
+```
 
 ### NOTE! 
 **For insert data in database use bcrypt hashed password in password(i.e. b0$GAr7E38xZ0.pIq8SgwoYpuqWKepsGA1HgejbZXmm0dOlHbPzOSB9q for 123456789 password)**
