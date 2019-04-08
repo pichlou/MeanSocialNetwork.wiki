@@ -58,7 +58,10 @@ Local server's URL is localhost:3000 and local client's URL is localhost:4200.Cl
 
 
 # Total time spent
-
+Total 22 hours time spend for project : 
+  * Learning 8h
+  * coding 10h
+  * debugging 4h
  
 
 
